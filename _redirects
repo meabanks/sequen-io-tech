@@ -1,0 +1,10 @@
+# Cloudflare Pages redirects for sequen.io
+#
+# Referral links: the app generates https://sequen.io/i/<code> (InviteFriendsCard).
+# Pre-launch, send them to the homepage and preserve the referral code as ?ref=<code>
+# so the waitlist page can capture it. 302 = temporary (change freely at launch).
+#
+# AT APP STORE LAUNCH: point these at the App Store instead, e.g.
+#   /i/:code   https://apps.apple.com/app/id6760676167?ref=:code   302
+#
+/i/:code   /?ref=:code   302

@@ -1,0 +1,4 @@
+# Cloudflare Pages headers for sequen.io
+# A10-005: Apple requires application/json for AASA (not octet-stream / text/plain).
+/.well-known/apple-app-site-association
+  Content-Type: application/json
